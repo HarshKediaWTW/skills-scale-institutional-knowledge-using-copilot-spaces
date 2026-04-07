@@ -17,7 +17,12 @@ Applies to all cross-functional projects that deliver product features, services
 - Project Manager (PM): coordinates delivery, schedules, risk, communications.
 - Product Manager (PdM): defines outcomes, prioritizes backlog, and measures success.
 - Developers: implement features, collaborate on design and testability.
-- QA/Testing: validate quality and acceptance criteria.
+- Technical Lead (TL): guides technical direction, architecture decisions, and mentors Developers.
+- UX Designer (UXD): researches user needs, designs wireframes and prototypes, validates usability.
+- QA Engineer (QAE): owns quality assurance, maintains test plans, and signs off on release readiness.
+- Business Analyst (BA): gathers requirements, maps processes, and translates business needs into technical stories.
+- DevOps/Release Engineer (DRE): manages CI/CD pipelines, deployments, monitoring, and operational runbooks.
+- Security Champion (SC): promotes security best practices, leads threat modeling, and coordinates security reviews.
 - Stakeholders: provide inputs and approvals.
 
 ## Key Artifacts
